@@ -15,3 +15,6 @@
 **Credits** (give cudos to the authors of your project)
 
 **License** (software license - we’ll discuss the different open-source licenses available next week)
+
+![jordan sreenshot](https://github.com/rielyjermaine/rielyjermaine.github.io/assets/160878966/f5e04f8c-037c-4d16-8f32-22b063f887dc)
+
